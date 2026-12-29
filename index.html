@@ -572,6 +572,7 @@ p{margin:0}
       el("sendOrder").disabled = true;
     } else {
       form.hidden = false;
+      el("sendOrder").disabled = false;
       box.innerHTML = cart.map(function(l,i){
         return '<div class="cart-line">'+
           '<b>'+l.name+'</b><span class="lp">'+ar(l.unit*l.qty)+' ج</span>'+
